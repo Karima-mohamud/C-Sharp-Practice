@@ -1,0 +1,11 @@
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.exe.config
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.exe
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.pdb
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.csproj.AssemblyReference.cache
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.Form1.resources
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.Properties.Resources.resources
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.csproj.GenerateResource.cache
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.csproj.CoreCompileInputs.cache
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.exe
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.pdb
+C:\Users\SMRC\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.exe.config

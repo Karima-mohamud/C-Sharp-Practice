@@ -1,0 +1,19 @@
+CREATE DATABASE HOSPITAL
+use HOSPITAL
+GO
+
+--CREATING THE TABLE
+CREATE TABLE patient
+(
+patientID INT PRIMARY KEY ,
+patientName VARCHAR(100) not null,
+age INT,
+phone VARCHAR(20)
+)
+
+--INSERTING
+INSERT INTO patient
+VALUES(11,'Maryam',21,615555555),
+(22,'Ibrahim',24,61788778)
+
+select * from patient
