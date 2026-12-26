@@ -1,0 +1,11 @@
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\bin\Debug\BankAccountMnagementSystem.exe.config
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\bin\Debug\BankAccountMnagementSystem.exe
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\bin\Debug\BankAccountMnagementSystem.pdb
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.csproj.AssemblyReference.cache
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.Form1.resources
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.Properties.Resources.resources
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.csproj.GenerateResource.cache
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.exe
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.pdb
+C:\Users\SMRC\source\repos\BankAccountMnagementSystem\BankAccountMnagementSystem\obj\Debug\BankAccountMnagementSystem.exe.config
